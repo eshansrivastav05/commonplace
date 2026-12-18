@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Commonplace · Daily fact</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#100c08;color:#f6e1b8;font-family:Georgia,'Times New Roman',serif}
+main{width:min(100%,610px);height:min(100dvh,540px);display:flex;flex-direction:column;padding:clamp(18px,6vw,36px);position:relative;background:radial-gradient(ellipse at 50% 28%,#53301788,transparent 68%),linear-gradient(120deg,#2c1c10,#140f09 60%,#27170d);isolation:isolate}
+main:before,main:after{content:"";position:absolute;pointer-events:none}
+main:before{inset:0;background:url(grain.svg);opacity:.16;mix-blend-mode:screen;z-index:-1}
+main:after{inset:7px;border:1px solid #ad793d80;outline:1px solid #91633255;outline-offset:3px}
+header,footer{display:flex;align-items:center;justify-content:space-between;color:#ddb477;gap:5px}
+header,.label{font:600 10px/1.4 Georgia,serif;letter-spacing:.19em;text-transform:uppercase}
+time{font-size:12px;letter-spacing:.04em;text-transform:none;font-weight:400}
+article{flex:1;min-height:0;overflow:auto;text-align:center;display:flex;flex-direction:column;align-items:center;scrollbar-width:thin;scrollbar-color:#ac7845 transparent}
+svg{width:100%;height:clamp(44px,22vh,116px);flex:none;margin:auto 0 8px;color:#d9a660}
+.label{font-size:11px;color:#efb773;overflow-wrap:anywhere;max-width:100%}
+p{font-size:clamp(17px,min(5.6vw,5.8vh),29px);line-height:1.32;text-wrap:balance;margin:12px 0 auto;overflow-wrap:anywhere;max-width:100%}
+footer{border-top:1px solid #a878425c;margin-top:12px;padding-top:8px;font-size:13px;font-style:italic}
+button{background:none;border:none;color:inherit;font:24px Georgia;cursor:pointer;min-width:36px;min-height:32px}
+button:hover{color:#fff1bb}button:disabled{opacity:.32;cursor:default}
+@media(max-height:340px){svg{height:38px}p{margin-top:6px;font-size:17px}footer{margin-top:6px;padding-top:2px}}
+@media(max-height:260px){svg{display:none}.label{margin-top:auto}}
+</style>
+<main>
+<header>Commonplace <time>Sample</time></header>
+<article aria-live="polite">
+<svg viewBox="0 0 330 94" fill="none" stroke="currentColor" aria-hidden="true">
+<path d="M15 47H103m124 0h88M36 44l5 3-5 3-5-3zM294 44l5 3-5 3-5-3z" opacity=".7"/>
+<g transform="translate(165 47)">
+<circle r="37" stroke-dasharray="1 4"/><circle r="31"/><circle r="29" opacity=".55"/>
+<g transform="rotate(-26)"><ellipse rx="50" ry="11"/><ellipse rx="50" ry="8" opacity=".55"/><ellipse rx="14" ry="31"/><path d="M0-43V43"/><circle cy="-43" r="2"/><circle cy="43" r="2"/></g>
+<path d="M0-18L3-3 16 0 3 3 0 18-3 3-16 0-3-3Z" fill="#ffdb90"/>
+<path d="M-52-28v12m-5-6h10m99 38v12m-5-6h10M-63 11v6m-3-3h6m123-31v6m-3-3h6"/>
+</g></svg>
+<div class="label">Number theory</div>
+<p>Every prime greater than 3 sits one step away from a multiple of 6. The reverse fails surprisingly early. Both 25 and 35 pass the test.</p>
+</article>
+<footer><button disabled aria-label="Older fact">←</button><span>Sample entry</span><button disabled aria-label="Newer fact">→</button></footer>
+</main>
+<script>
+const [older,newer]=document.querySelectorAll('button'), statusLine=document.querySelector('span');
+let entries=[],index=0;
+function fit(){
+ const area=document.querySelector('article'), body=document.querySelector('p'), icon=document.querySelector('svg');
+ body.style.fontSize=icon.style.height='';
+ if(area.scrollHeight>area.clientHeight)icon.style.height='36px';
+ let size=parseFloat(getComputedStyle(body).fontSize);
+ while(area.scrollHeight>area.clientHeight && size>16)body.style.fontSize=(--size)+'px';
+}
+window.addEventListener('resize',fit);
+fit();
+function show(i){
+ index=i;
+ const entry=entries[i];
+ document.querySelector('time').textContent=new Date(entry.date+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+ document.querySelector('.label').textContent=entry.topic;
+ document.querySelector('p').textContent=entry.fact;
+ document.querySelector('article').scrollTop=0;
+ statusLine.textContent='Gemini  ·  Folio '+String(entries.length-i).padStart(3,'0');
+ fit();
+ older.disabled=i>=entries.length-1; newer.disabled=i===0;
+}
+older.onclick=()=>show(index+1);
+newer.onclick=()=>show(index-1);
+async function refresh(){
+ try{
+  const response=await fetch('facts.json',{cache:'no-cache'});
+  if(!response.ok)throw Error();
+  const data=await response.json();
+  if(!data.length)return;
+  const previous=index && entries[index].date;
+  entries=data;
+  show(Math.max(0,entries.findIndex(x=>x.date===previous)));
+ }catch{if(!entries.length)statusLine.textContent='Offline · Sample entry'}
+}
+if(location.protocol!=='file:'){
+ refresh();
+ setInterval(()=>{if(!document.hidden)refresh()},900000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+}
+</script>
+</html>
