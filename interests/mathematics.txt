@@ -1,0 +1,31 @@
+Arithmetic
+Logic
+Set Theory
+Number Theory
+Discrete Mathematics
+Graph Theory
+Algebra
+Geometry
+Trigonometry
+Calculus
+Multivariable Calculus
+Linear Algebra
+Probability
+Statistics
+Differential Equations
+Real Analysis
+Measure Theory
+Functional Analysis
+Differential Geometry
+Category Theory
+Complex Analysis
+Topology
+Abstract Algebra
+Advanced Analysis
+Algebraic Geometry
+Algebraic Topology
+Mathematical Modeling
+Operations Research
+Information Theory
+Game Theory
+Decision Theory
