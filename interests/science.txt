@@ -1,4 +1,106 @@
-Number theory
-Computer science
-Mathematical logic
-Dynamical systems
+Classical Mechanics
+Experimental Physics
+Waves and Oscillations
+Thermodynamics
+Electromagnetism
+Computational Physics
+Optics
+Statistical Mechanics
+Special Relativity
+Quantum Physics
+Fluid Mechanics
+General Relativity
+Atomic Physics
+Condensed Matter Physics
+Astrophysics
+Quantum Field Theory
+Nuclear Physics
+Plasma Physics
+String Theory
+General Chemistry
+Analytical Chemistry
+Organic Chemistry
+Inorganic Chemistry
+Physical Chemistry
+Biochemistry
+Materials Chemistry
+Computational Chemistry
+Cell Biology
+Molecular Biology
+Genetics
+Microbiology
+Developmental Biology
+Genomics
+Immunology
+Neuroscience
+Bioinformatics
+Evolutionary Biology
+Behavioral Biology
+Systems Biology
+Botany
+Zoology
+Synthetic Biology
+Ecology
+Biotechnology
+Marine Biology
+Paleontology
+Physiology
+Anatomy
+Pathology
+Obstetrics and Gynecology
+Surgery
+Internal Medicine
+Pharmacology
+Infectious Disease
+Neurology
+Pediatrics
+Emergency Medicine
+Oncology
+Cardiology
+Psychiatry
+Epidemiology
+Public Health
+Geology
+Geophysics
+Meteorology
+Oceanography
+Planetary Science
+Seismology
+Volcanology
+Hydrology
+Climatology
+Soil Science
+Environmental Science
+Glaciology
+Physical Geography
+Cartography
+GIS
+Human Geography
+Economic Geography
+Political Geography
+Cultural Geography
+Urban Geography
+Statics
+Dynamics
+Fluid Mechanics
+Structural Analysis
+Material Analysis
+Structural Engineering
+Solid Mechanics
+Systems Engineering
+Vibrations
+Materials Science
+Metallurgy
+Materials Engineering
+Control Theory
+Robotics
+Mechanical Engineering
+Aerodynamics
+Hydraulics
+Heat Transfer
+Thermal Engineering
+Nuclear Engineering
+Circuits and Electronics
+Signals and Systems
+Electrical Engineering
+Biomedical Engineering
