@@ -1,0 +1,34 @@
+Compiler Design
+Information Technology
+Java
+Programming Tools
+Software Engineering
+Data Structures
+Algorithms
+Theory of Computation
+C
+Computer Architecture
+Low-Level Computing
+Operating Systems
+Distributed Systems
+Parallel Computing
+High-Performance Computing
+Embedded Systems
+Databases
+Networking
+Web Development
+Software Architecture
+Python
+Data Science
+Machine Learning
+Artificial Intelligence
+Robotics
+Computer Security
+Cryptography
+Privacy and Security Engineering
+Cybersecurity
+Cloud Computing
+DevOps
+Computer Graphics
+Human-Computer Interaction
+Quantum Computing
