@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-19",
+    "topic": "Cybersecurity",
+    "fact": "Most passwords are not stored as plain text. Servers save a mathematical fingerprint instead, meaning even a database breach does not reveal your actual password to the hackers."
+  },
+  {
     "date": "2026-12-18",
     "topic": "Art history",
     "fact": "During the Renaissance, painters often used expensive lapis lazuli pigment only for the robes of the Virgin Mary, making her iconic blue status a literal marker of financial wealth."
