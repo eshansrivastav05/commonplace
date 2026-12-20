@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-20",
+    "topic": "Computer Security",
+    "fact": "Modern processors leak data by speculatively executing code paths that should be forbidden, allowing attackers to read protected memory contents through timing differences in the system cache."
+  },
+  {
     "date": "2026-12-19",
     "topic": "Cybersecurity",
     "fact": "Most passwords are not stored as plain text. Servers save a mathematical fingerprint instead, meaning even a database breach does not reveal your actual password to the hackers."
