@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-22",
+    "topic": "Operating Systems",
+    "fact": "Modern operating systems use virtual memory to map data to fake addresses, allowing programs to believe they possess more physical RAM than the computer actually contains at that moment."
+  },
+  {
     "date": "2026-12-21",
     "topic": "Art History",
     "fact": "Renaissance artists often used camera obscuras, early optical devices that projected images onto canvases, to achieve the mathematically precise perspective seen in their realistic masterpieces."
