@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-23",
+    "topic": "Statistical Mechanics",
+    "fact": "Entropy always increases because there are vastly more disordered states than ordered ones, making chaos the most statistically probable outcome for any closed system left to evolve over time."
+  },
+  {
     "date": "2026-12-22",
     "topic": "Operating Systems",
     "fact": "Modern operating systems use virtual memory to map data to fake addresses, allowing programs to believe they possess more physical RAM than the computer actually contains at that moment."
