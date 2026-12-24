@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-24",
+    "topic": "British Literature",
+    "fact": "The iconic gothic novel Frankenstein was written by Mary Shelley when she was only eighteen years old, largely inspired by a ghost story contest during a stormy summer holiday."
+  },
+  {
     "date": "2026-12-23",
     "topic": "Statistical Mechanics",
     "fact": "Entropy always increases because there are vastly more disordered states than ordered ones, making chaos the most statistically probable outcome for any closed system left to evolve over time."
