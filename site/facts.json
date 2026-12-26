@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-26",
+    "topic": "Algebraic Geometry",
+    "fact": "Two polynomial equations can define a geometric shape, yet changing their coefficients slightly might transform a smooth curve into one with a sharp, singular point where it self-intersects."
+  },
+  {
     "date": "2026-12-25",
     "topic": "Interwar America and Great Depression",
     "fact": "During the Great Depression, thousands of Americans immigrated to the Soviet Union seeking industrial jobs, lured by the false promise of steady work while their homeland suffered economically."
