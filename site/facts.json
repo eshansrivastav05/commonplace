@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-27",
+    "topic": "Multivariable Calculus",
+    "fact": "In three dimensions, you can define a shape with finite volume but infinite surface area, meaning you could fill it with paint but never finish painting its entire outer boundary."
+  },
+  {
     "date": "2026-12-26",
     "topic": "Algebraic Geometry",
     "fact": "Two polynomial equations can define a geometric shape, yet changing their coefficients slightly might transform a smooth curve into one with a sharp, singular point where it self-intersects."
