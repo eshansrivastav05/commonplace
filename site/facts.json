@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-31",
+    "topic": "Structural Analysis",
+    "fact": "The shortest path between two points is not always the most efficient for structures because arches often carry loads more effectively by turning tension into pure compression."
+  },
+  {
     "date": "2026-12-30",
     "topic": "Early Modern Philosophy",
     "fact": "René Descartes believed animals lacked souls and minds, treating them as complex biological machines that could not actually feel pain when they cried out in distress during vivisection."
